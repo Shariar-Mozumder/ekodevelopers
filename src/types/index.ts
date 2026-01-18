@@ -90,6 +90,7 @@ export interface PublicUser {
   role: 'admin' | 'customer'
   customerCode?: string
   status: 'active' | 'inactive'
+  assignedProjects?: string[]
 }
 
 // Customer Property - Links customers to their units
