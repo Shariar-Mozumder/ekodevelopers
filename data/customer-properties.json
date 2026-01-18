@@ -1,0 +1,22 @@
+{
+  "properties": [
+    {
+      "id": "1",
+      "customerId": "2",
+      "customerCode": "EKO-2024-0001",
+      "projectId": "1",
+      "projectName": "EKO Prottasha",
+      "unitNumber": "A-501",
+      "unitType": "3 Bedroom",
+      "unitSize": "1485 sft",
+      "floor": "5th Floor",
+      "purchaseDate": "2024-01-15",
+      "purchasePrice": 15000000,
+      "paidAmount": 5000000,
+      "remainingAmount": 10000000,
+      "status": "under-construction",
+      "photos": [],
+      "createdAt": "2024-01-15T00:00:00Z"
+    }
+  ]
+}

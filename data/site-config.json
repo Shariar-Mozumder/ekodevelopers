@@ -1,0 +1,100 @@
+{
+  "site": {
+    "name": "EKO Developers",
+    "tagline": "Building Dreams, Creating Communities",
+    "logo": "/images/logo.png",
+    "logoColored": "/images/logo-colored.png",
+    "favicon": "/images/favicon.ico"
+  },
+  "socialMedia": {
+    "facebook": "https://www.facebook.com/profile.php?id=61585466231201",
+    "twitter": "https://twitter.com/ekodevelopers",
+    "instagram": "https://instagram.com/ekodevelopers",
+    "linkedin": "https://linkedin.com/company/ekodevelopers",
+    "youtube": "https://youtube.com/ekodevelopers"
+  },
+  "contact": {
+    "phone": "+880 1715215049",
+    "email": "shmozumder2@gmail.com",
+    "address": "381/1, Kazipara, Mirpur, Dhaka, Bangladesh",
+    "hotline": "+880 1715215049",
+    "messenger": "https://m.me/ekodevelopers",
+    "whatsapp": "https://wa.me/8801715215049"
+  },
+  "navigation": {
+    "menuItems": [
+      {
+        "label": "Home",
+        "path": "/",
+        "type": "link"
+      },
+      {
+        "label": "About Us",
+        "path": "/about",
+        "type": "dropdown",
+        "children": [
+          {
+            "label": "Corporate Info",
+            "path": "/about/corporate-info"
+          },
+          {
+            "label": "Our Leaders",
+            "path": "/about/leaders"
+          },
+          {
+            "label": "Awards & Accolades",
+            "path": "/about/awards"
+          }
+        ]
+      },
+      {
+        "label": "Projects",
+        "path": "/projects",
+        "type": "dropdown",
+        "children": [
+          {
+            "label": "Residential",
+            "path": "/projects?type=Residential"
+          },
+          {
+            "label": "Commercial",
+            "path": "/projects?type=Commercial"
+          },
+          {
+            "label": "Sapphire Series",
+            "path": "/projects?category=Sapphire Series"
+          },
+          {
+            "label": "LandShare",
+            "path": "/projects?type=LandShare"
+          }
+        ]
+      },
+      {
+        "label": "Landowner",
+        "path": "/landowner",
+        "type": "link"
+      },
+      {
+        "label": "Media Center",
+        "path": "/media",
+        "type": "link"
+      },
+      {
+        "label": "Career",
+        "path": "/career",
+        "type": "link"
+      },
+      {
+        "label": "Customer Enquiry",
+        "path": "/enquiry",
+        "type": "link"
+      },
+      {
+        "label": "Contact",
+        "path": "/contact",
+        "type": "link"
+      }
+    ]
+  }
+}

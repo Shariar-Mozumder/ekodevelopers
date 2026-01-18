@@ -1,0 +1,35 @@
+{
+  "news": [
+    {
+      "id": "1",
+      "title": "EKO Developers Launches New Premium Project",
+      "type": "news",
+      "date": "2024-01-15",
+      "image": "/images/campaigns/breathe.jpg",
+      "excerpt": "EKO Developers announces the launch of its latest premium residential project in Dhanmondi.",
+      "content": "Full content here..."
+    }
+  ],
+  "blogs": [
+    {
+      "id": "1",
+      "title": "Top Reasons to Invest in Bangladesh Real Estate",
+      "type": "blog",
+      "date": "2024-01-10",
+      "image": "/images/campaigns/savoring.jpg",
+      "excerpt": "Discover why investing in Bangladesh real estate is a smart choice.",
+      "content": "Full content here..."
+    }
+  ],
+  "events": [
+    {
+      "id": "1",
+      "title": "EKO Developers Annual Fair 2024",
+      "type": "event",
+      "date": "2024-02-01",
+      "image": "/images/campaigns/seamless.jpg",
+      "excerpt": "Join us for our annual property fair with special offers.",
+      "content": "Full content here..."
+    }
+  ]
+}

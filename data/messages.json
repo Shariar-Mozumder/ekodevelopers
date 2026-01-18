@@ -1,0 +1,14 @@
+{
+  "messages": [
+    {
+      "id": "1",
+      "customerId": "2",
+      "fromAdmin": true,
+      "subject": "Welcome to EKO Developers Family",
+      "content": "Dear John, Welcome to the EKO Developers family! We are excited to have you as a valued customer. Your unit A-501 at EKO Prottasha is under construction and we will keep you updated on the progress. Please feel free to reach out if you have any questions.",
+      "attachments": [],
+      "isRead": false,
+      "createdAt": "2024-01-15T00:00:00Z"
+    }
+  ]
+}

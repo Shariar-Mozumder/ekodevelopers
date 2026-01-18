@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@ekodevelopers.com",
+      "passwordHash": "$2a$12$C5Jdbk2bjYX6IhW5X.Y7duJsdvad7KNIo0qlEXBv3ZM8Pele9orni",
+      "name": "Admin User",
+      "phone": "+880 1234 567890",
+      "role": "admin",
+      "status": "active",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "2",
+      "email": "customer@example.com",
+      "passwordHash": "$2a$12$1AUBGwjV8M8GL3ooHmtn3uKUYg6VOiVqokhvbd.QmPp0CphuWlLkq",
+      "name": "John Customer",
+      "phone": "+880 1711 123456",
+      "role": "customer",
+      "customerCode": "EKO-2024-0001",
+      "assignedProjects": [
+        "1"
+      ],
+      "status": "active",
+      "createdAt": "2024-01-15T00:00:00Z"
+    },
+    {
+      "email": "shmozumder2@gmail.com",
+      "passwordHash": "$2a$12$nR5ojvMnVpF.7VhcgK.eYur2QSE7kNu0klUrntT.bFyyks5GYQM7C",
+      "name": "Md Shariar Hossain",
+      "phone": "01853297010",
+      "role": "customer",
+      "customerCode": "EKO-2026-9477",
+      "assignedProjects": [],
+      "status": "active",
+      "id": "1768750748952",
+      "createdAt": "2026-01-18T15:39:08.952Z"
+    }
+  ]
+}

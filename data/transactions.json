@@ -1,0 +1,17 @@
+{
+  "transactions": [
+    {
+      "id": "1",
+      "customerId": "2",
+      "propertyId": "1",
+      "amount": 5000000,
+      "paymentMethod": "bank-transfer",
+      "paymentReference": "TXN-2024-001",
+      "paymentDate": "2024-01-15",
+      "description": "Initial Down Payment",
+      "receiptUrl": "/receipts/txn-001.pdf",
+      "status": "verified",
+      "createdAt": "2024-01-15T00:00:00Z"
+    }
+  ]
+}

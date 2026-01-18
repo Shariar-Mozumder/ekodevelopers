@@ -1,0 +1,45 @@
+{
+  "corporateInfo": {
+    "title": "Corporate Information",
+    "content": "EKO Developers is a leading real estate development company in Bangladesh, committed to building quality homes and commercial spaces.",
+    "mission": "To create sustainable, modern living spaces that enhance the quality of life for our customers.",
+    "vision": "To be the most trusted and innovative real estate developer in Bangladesh.",
+    "values": [
+      "Integrity",
+      "Quality",
+      "Innovation",
+      "Customer Focus",
+      "Sustainability"
+    ]
+  },
+  "leaders": [
+    {
+      "id": "1",
+      "name": "John Doe",
+      "position": "CEO",
+      "image": "/images/campaigns/elegance.jpg",
+      "bio": "With over 20 years of experience in real estate development..."
+    },
+    {
+      "id": "2",
+      "name": "Jane Smith",
+      "position": "CTO",
+      "image": "/images/campaigns/harmony.jpg",
+      "bio": "Leading innovation in construction technology..."
+    }
+  ],
+  "awards": [
+    {
+      "id": "1",
+      "title": "Best Real Estate Developer 2024",
+      "year": "2024",
+      "image": "/images/campaigns/dream.jpg"
+    },
+    {
+      "id": "2",
+      "title": "Sustainable Development Award",
+      "year": "2023",
+      "image": "/images/campaigns/experience.jpg"
+    }
+  ]
+}

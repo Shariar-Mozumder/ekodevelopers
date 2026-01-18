@@ -1,0 +1,55 @@
+{
+  "campaigns": [
+    {
+      "id": "1",
+      "title": "Welcome to EKO Developers",
+      "subtitle": "Building Dreams, Creating Communities",
+      "type": "slider",
+      "priority": 1,
+      "active": true,
+      "image": "/images/campaigns/dream.jpg",
+      "video": null,
+      "textOverlay": {
+        "title": "Welcome to EKO Developers",
+        "subtitle": "Building Dreams, Creating Communities",
+        "position": "center"
+      },
+      "link": "/projects",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "2",
+      "title": "EKO Prottasha",
+      "subtitle": "Experience Royal Grandeur",
+      "type": "slider",
+      "priority": 2,
+      "active": true,
+      "image": "/images/campaigns/experience.jpg",
+      "video": null,
+      "textOverlay": {
+        "title": "EKO Prottasha",
+        "subtitle": "Experience Royal Grandeur in Dhanmondi",
+        "position": "left"
+      },
+      "link": "/projects/eko-prottasha",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "3",
+      "title": "Live in Harmony",
+      "subtitle": "Where Nature Meets Modern Living",
+      "type": "slider",
+      "priority": 3,
+      "active": true,
+      "image": "/images/campaigns/harmony.jpg",
+      "video": null,
+      "textOverlay": {
+        "title": "Live in Harmony",
+        "subtitle": "Where Nature Meets Modern Living",
+        "position": "right"
+      },
+      "link": "/projects",
+      "createdAt": "2024-01-01T00:00:00Z"
+    }
+  ]
+}

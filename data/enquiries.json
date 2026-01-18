@@ -1,0 +1,24 @@
+{
+  "enquiries": [
+    {
+      "name": "Md Shariar Hossain",
+      "email": "shmozumder2@gmail.com",
+      "phone": "01853297010",
+      "subject": "Contact Form Submission",
+      "message": "Hey, I am interested.",
+      "status": "new",
+      "id": "1768746899526",
+      "createdAt": "2026-01-18T14:34:59.527Z"
+    },
+    {
+      "name": "Md Shariar Hossain",
+      "email": "shmozumder2@gmail.com",
+      "phone": "01853297010",
+      "subject": "project-inquiry",
+      "message": "This is test",
+      "status": "new",
+      "id": "1768746964179",
+      "createdAt": "2026-01-18T14:36:04.179Z"
+    }
+  ]
+}

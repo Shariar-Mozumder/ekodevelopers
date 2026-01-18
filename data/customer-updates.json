@@ -1,0 +1,14 @@
+{
+  "updates": [
+    {
+      "id": "1",
+      "customerId": null,
+      "projectId": "1",
+      "title": "Foundation Work Completed",
+      "content": "We are pleased to inform you that the foundation work for EKO Prottasha has been completed successfully. The construction is progressing as per schedule.",
+      "photos": ["/images/updates/foundation-1.jpg"],
+      "type": "milestone",
+      "createdAt": "2024-02-01T00:00:00Z"
+    }
+  ]
+}

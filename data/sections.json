@@ -1,0 +1,36 @@
+{
+  "sections": [
+    {
+      "id": "1",
+      "component": "HeroSlider",
+      "title": "Hero Slider",
+      "subtitle": "Main hero section",
+      "active": true,
+      "priority": 1
+    },
+    {
+      "id": "2",
+      "component": "FeaturedProjects",
+      "title": "Featured Projects",
+      "subtitle": "Our Premium Developments",
+      "active": true,
+      "priority": 2
+    },
+    {
+      "id": "3",
+      "component": "LandmarkProjects",
+      "title": "Landmark Projects",
+      "subtitle": "Explore our landmark developments",
+      "active": true,
+      "priority": 3
+    },
+    {
+      "id": "4",
+      "component": "ProjectsMap",
+      "title": "Project Locations",
+      "subtitle": "Find our projects on the map",
+      "active": true,
+      "priority": 4
+    }
+  ]
+}

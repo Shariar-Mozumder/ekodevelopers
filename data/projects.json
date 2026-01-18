@@ -1,0 +1,259 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "name": "EKO Prottasha",
+      "slug": "eko-prottasha",
+      "type": "Residential",
+      "category": "Sapphire Series",
+      "status": "Ongoing",
+      "location": "Dhanmondi",
+      "priority": 1,
+      "featured": true,
+      "preBookingEnabled": true,
+      "coordinates": {
+        "lat": 23.7465,
+        "lng": 90.376
+      },
+      "atAGlance": {
+        "address": "Plot 74, Dinanath Sen Road, Dhanmondi, Dhaka",
+        "type": "Residential Building",
+        "landArea": "11.37 Katha",
+        "levels": "10 Storied (G+9)",
+        "apartmentSize": "1485 - 1505 sft.",
+        "unitsPerLevel": "03",
+        "units": "26",
+        "parkings": "26",
+        "elevator": "02",
+        "staircase": "01, with Fire Door",
+        "bedroom": "03",
+        "handover": "June 2026"
+      },
+      "images": [
+        "/images/projects/eko-prottasha/1.jpg",
+        "/images/projects/eko-prottasha/2.jpg",
+        "/images/projects/eko-prottasha/3.jpg"
+      ],
+      "video": {
+        "type": "youtube",
+        "url": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+      },
+      "description": "Experience Royal Grandeur with EKO Prottasha - A premium residential project in the heart of Dhanmondi.",
+      "progress": 65,
+      "gallery": [
+        "/images/projects/eko-prottasha/gallery/1.jpg",
+        "/images/projects/eko-prottasha/gallery/2.jpg",
+        "/images/projects/eko-prottasha/gallery/3.jpg"
+      ],
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "2",
+      "name": "EKO Cityscape Heights",
+      "slug": "eko-cityscape-heights",
+      "type": "Commercial",
+      "category": "Sapphire Series",
+      "status": "Upcoming",
+      "location": "Kakrail",
+      "priority": 2,
+      "featured": true,
+      "preBookingEnabled": true,
+      "coordinates": {
+        "lat": 23.73,
+        "lng": 90.41
+      },
+      "atAGlance": {
+        "address": "Kakrail, Dhaka",
+        "type": "Commercial Building",
+        "landArea": "15.50 Katha",
+        "levels": "15 Storied (G+14)",
+        "apartmentSize": "1200 - 2000 sft.",
+        "unitsPerLevel": "04",
+        "units": "60",
+        "parkings": "60",
+        "elevator": "03",
+        "staircase": "02, with Fire Door",
+        "bedroom": "N/A",
+        "handover": "December 2027"
+      },
+      "images": [
+        "/images/projects/eko-cityscape/1.jpg",
+        "/images/projects/eko-cityscape/2.jpg"
+      ],
+      "video": {
+        "type": "static",
+        "url": "/videos/projects/eko-cityscape.mp4"
+      },
+      "description": "EKO Cityscape Heights - A modern commercial complex in the bustling area of Kakrail.",
+      "progress": 30,
+      "gallery": [
+        "/images/projects/eko-cityscape/gallery/1.jpg",
+        "/images/projects/eko-cityscape/gallery/2.jpg"
+      ],
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "3",
+      "name": "EKO Rebecca Mohiuddin",
+      "slug": "eko-rebecca-mohiuddin",
+      "type": "Residential",
+      "category": "Sapphire Series",
+      "status": "Ongoing",
+      "location": "Dhanmondi",
+      "priority": 3,
+      "featured": true,
+      "preBookingEnabled": false,
+      "coordinates": {
+        "lat": 23.75,
+        "lng": 90.38
+      },
+      "atAGlance": {
+        "address": "Dhanmondi, Dhaka",
+        "type": "Residential Building",
+        "landArea": "12.00 Katha",
+        "levels": "12 Storied (G+11)",
+        "apartmentSize": "1500 - 1800 sft.",
+        "unitsPerLevel": "03",
+        "units": "36",
+        "parkings": "36",
+        "elevator": "02",
+        "staircase": "01, with Fire Door",
+        "bedroom": "03",
+        "handover": "March 2027"
+      },
+      "images": [
+        "/images/projects/eko-rebecca/1.jpg"
+      ],
+      "video": null,
+      "description": "EKO Rebecca Mohiuddin - Luxury living in Dhanmondi.",
+      "progress": 50,
+      "gallery": [
+        "/images/projects/eko-rebecca/gallery/1.jpg"
+      ],
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "4",
+      "name": "EKO Crimson Palace",
+      "slug": "eko-crimson-palace",
+      "type": "Residential",
+      "category": "Standard",
+      "status": "Ongoing",
+      "location": "Maghbazar",
+      "priority": 4,
+      "featured": false,
+      "preBookingEnabled": true,
+      "coordinates": {
+        "lat": 23.76,
+        "lng": 90.4
+      },
+      "atAGlance": {
+        "address": "Maghbazar, Dhaka",
+        "type": "Residential Building",
+        "landArea": "10.00 Katha",
+        "levels": "8 Storied (G+7)",
+        "apartmentSize": "1200 - 1500 sft.",
+        "unitsPerLevel": "02",
+        "units": "16",
+        "parkings": "16",
+        "elevator": "01",
+        "staircase": "01, with Fire Door",
+        "bedroom": "02-03",
+        "handover": "September 2026"
+      },
+      "images": [
+        "/images/projects/eko-crimson/1.jpg"
+      ],
+      "video": null,
+      "description": "EKO Crimson Palace - Affordable luxury in Maghbazar.",
+      "progress": 70,
+      "gallery": [
+        "/images/projects/eko-crimson/gallery/1.jpg"
+      ],
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "5",
+      "name": "EKO Winter Berry",
+      "slug": "eko-winter-berry",
+      "type": "Residential",
+      "category": "Sapphire Series",
+      "status": "Upcoming",
+      "location": "Dhanmondi",
+      "priority": 5,
+      "featured": true,
+      "preBookingEnabled": true,
+      "coordinates": {
+        "lat": 23.745,
+        "lng": 90.375
+      },
+      "atAGlance": {
+        "address": "Dhanmondi, Dhaka",
+        "type": "Residential Building",
+        "landArea": "13.00 Katha",
+        "levels": "11 Storied (G+10)",
+        "apartmentSize": "1600 - 2000 sft.",
+        "unitsPerLevel": "03",
+        "units": "33",
+        "parkings": "33",
+        "elevator": "02",
+        "staircase": "01, with Fire Door",
+        "bedroom": "03-04",
+        "handover": "June 2028"
+      },
+      "images": [
+        "/images/projects/eko-winter/1.jpg"
+      ],
+      "video": {
+        "type": "youtube",
+        "url": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+      },
+      "description": "EKO Winter Berry - Modern living spaces in Dhanmondi.",
+      "progress": 15,
+      "gallery": [
+        "/images/projects/eko-winter/gallery/1.jpg"
+      ],
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "6",
+      "name": "EKO LandShare Premium",
+      "slug": "eko-landshare-premium",
+      "type": "LandShare",
+      "category": "Premium",
+      "status": "Available",
+      "location": "Uttara",
+      "priority": 6,
+      "featured": false,
+      "preBookingEnabled": false,
+      "coordinates": {
+        "lat": 23.87,
+        "lng": 90.39
+      },
+      "atAGlance": {
+        "address": "Uttara, Dhaka",
+        "type": "Land Share",
+        "landArea": "5.00 Katha per share",
+        "levels": "N/A",
+        "apartmentSize": "N/A",
+        "unitsPerLevel": "N/A",
+        "units": "20 Shares",
+        "parkings": "N/A",
+        "elevator": "N/A",
+        "staircase": "N/A",
+        "bedroom": "N/A",
+        "handover": "Immediate"
+      },
+      "images": [
+        "/images/campaigns/woven-light.jpg"
+      ],
+      "video": null,
+      "description": "EKO LandShare Premium - Premium land investment opportunity in Uttara.",
+      "progress": 100,
+      "gallery": [
+        "/images/campaigns/woven-light.jpg"
+      ],
+      "createdAt": "2024-01-01T00:00:00Z"
+    }
+  ]
+}
